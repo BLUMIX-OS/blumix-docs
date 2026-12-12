@@ -29,7 +29,6 @@
     "dev": "vite dev",
     "build": "vite build",
     "start": "vite preview",
-    "deploy": "vinext-cloudflare deploy --warm-cache",
-    "deploy:response-store": "cf deploy --prebuilt --mode production --worker blumix-os-response-store"
+    "deploy": "vinext-cloudflare deploy"
   }
 }
