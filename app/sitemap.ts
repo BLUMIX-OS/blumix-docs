@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAllDocuments } from "@/lib/utils";
 
-const siteUrl = "https://blumix.dpdns.org";
+const siteUrl = "https://docs.blumix.dpdns.org";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages = ["", "/docs", "/news", "/versions", "/contributors"].map(

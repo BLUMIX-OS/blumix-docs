@@ -12,7 +12,7 @@ const pressStart = Press_Start_2P({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://blumix.dpdns.org"),
+  metadataBase: new URL("https://docs.blumix.dpdns.org"),
   title:{
     default: "BlumixOS — MINIX-based Operating System for SNES",
     template: "%s | BlumixOS",
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     title: "BlumixOS",
     description:
       "BLUMIX is a MINIX-based operating system designed to turn the SNES into a dumb terminal, using an ESP32 as a communication bridge to the server.",
-    url: "https://blumix.dpdns.org",
+    url: "https://docs.blumix.dpdns.org",
     siteName: "blumix-os",
     images: [
       {
@@ -96,7 +96,7 @@ export default function RootLayout({
     operatingSystem: "Super Nintendo Entertainment System (SNES), MINIX",
     description:
       "BLUMIX is a MINIX-based operating system designed to turn the SNES into a dumb terminal, using an ESP32 as a communication bridge to the server.",
-    url: "https://blumix.dpdns.org",
+    url: "https://docs.blumix.dpdns.org",
     image: "https://avatars.githubusercontent.com/u/367861675?s=800&v=4",
     codeRepository: "https://github.com/BLUMIX-OS/blumix",
     author: [
