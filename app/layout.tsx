@@ -1,5 +1,15 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { Inter, Press_Start_2P } from "next/font/google";
+import { cn } from "@/lib/utils";
+import { Navbar } from "@/components/navbar";
+
+const inter = Inter({subsets:['latin'],variable:'--font-sans'});
+const pressStart = Press_Start_2P({
+  weight: "400",
+  subsets: ["latin"],
+  variable: "--font-pixel",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://blumix.dpdns.org"),
@@ -108,14 +118,22 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en">
+    <html
+      lang="en"
+      className={cn("font-sans", inter.variable, pressStart.variable)}
+    >
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body>{children}</body>
+      <body>
+        <Navbar />
+        <main className="mx-auto w-full max-w-7xl px-3 sm:px-6">
+          {children}
+        </main>
+      </body>
     </html>
   );
 }

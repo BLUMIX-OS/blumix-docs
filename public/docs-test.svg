@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240" role="img" aria-labelledby="title description">
+  <title id="title">Ilustração de teste para a documentação</title>
+  <desc id="description">Um cartão escrito BLUMIX Docs em fundo vermelho escuro.</desc>
+  <rect width="640" height="240" rx="24" fill="#171717"/>
+  <rect x="20" y="20" width="600" height="200" rx="18" fill="#7f1d1d"/>
+  <text x="50%" y="48%" fill="#fff" font-family="system-ui, sans-serif" font-size="42" font-weight="700" text-anchor="middle">BLUMIX Docs</text>
+  <text x="50%" y="68%" fill="#fecaca" font-family="system-ui, sans-serif" font-size="20" text-anchor="middle">Imagem local de exemplo</text>
+</svg>

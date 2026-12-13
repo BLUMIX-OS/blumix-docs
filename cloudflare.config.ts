@@ -16,6 +16,8 @@ export default defineConfig({
       ASSETS: bindings.assets(),
       IMAGES: bindings.images(),
       VINEXT_KV_CACHE: bindings.kv(),
+      GITHUB_TOKEN: bindings.secret("GITHUB_TOKEN"),
+
     },
   }),
 });
