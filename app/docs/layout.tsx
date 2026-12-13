@@ -1,7 +1,7 @@
 
 import { DocsProvider } from "@/components/docs-context";
 import { SidebarUI } from "@/components/sidebar";
-import { SidebarProvider } from "@/components/ui/sidebar";
+import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
 import { getAllFiles } from "@/lib/utils";
 
 export default async function DocsLayout({
@@ -29,6 +29,15 @@ export default async function DocsLayout({
             <SidebarUI initialFiles={files} />
 
             <main className="min-w-0 flex-1">
+              <div className="sticky top-16 z-20 flex h-10 items-center gap-2 bg-background/95">
+                <SidebarTrigger
+                  aria-label="Open or close the sidebar"
+                  title="Open or close the sidebar"
+                />
+                <span className="text-sm text-muted-foreground">
+                  Documents
+                </span>
+              </div>
               {children}
             </main>
           </SidebarProvider>
