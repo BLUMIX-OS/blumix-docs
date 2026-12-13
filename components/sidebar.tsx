@@ -1,8 +1,8 @@
 "use client";
+import Link from "next/link";
 import { useState } from "react";
 import { Sidebar, SidebarContent, SidebarGroup, SidebarMenu, SidebarMenuButton, SidebarMenuItem, SidebarMenuSub } from "./ui/sidebar";
 import type { FileList } from "@/lib/utils";
-import { useDocs } from "./docs-context";
 interface SidebarUIProps {
   initialFiles: FileList[];
 }
@@ -23,7 +23,7 @@ export function SidebarUI({ initialFiles }: SidebarUIProps){
                 <SidebarGroup>
                     <SidebarMenu>
                         {itens.map((item)=>(
-                            <FileTreeItem item={item}/>
+                            <FileTreeItem item={item} key={item.path}/>
                         ))}
                     </SidebarMenu>
                 </SidebarGroup>
@@ -32,13 +32,16 @@ export function SidebarUI({ initialFiles }: SidebarUIProps){
     )
 }
 function FileTreeItem({item}: {item: FileList}){
-    const {setSelectedFile} = useDocs();
     if(!item.isDirectory){
         return (
             <SidebarMenuItem>
-                <SidebarMenuButton onClick={() =>{setSelectedFile(item)}}>
-                    {item.name}
-                </SidebarMenuButton>
+                <SidebarMenuButton
+                    render={
+                        <Link href={`/docs/${item.path.slice("docs/".length).replace(/\.md$/, "").split("/").map(encodeURIComponent).join("/")}`}>
+                            {item.name}
+                        </Link>
+                    }
+                />
             </SidebarMenuItem>
         );
     }

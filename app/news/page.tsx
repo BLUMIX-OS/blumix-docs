@@ -1,8 +1,16 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, ExternalLink, Megaphone } from "lucide-react";
 import { getOrgAnnouncements } from "@/lib/github";
 
 export const revalidate = 3600;
+
+export const metadata: Metadata = {
+  title: "BLUMIX Project News",
+  description:
+    "Announcements and development updates for the BLUMIX SNES, ESP32, and operating system project.",
+  alternates: { canonical: "/news" },
+};
 
 const PAGE_SIZE = 6;
 

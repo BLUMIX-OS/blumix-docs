@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import {
   getRepositoryData,
@@ -5,6 +6,13 @@ import {
 } from "@/lib/github";
 
 export const revalidate = 3600;
+
+export const metadata: Metadata = {
+  title: "BLUMIX Releases and Versions",
+  description:
+    "Browse BLUMIX OS, ESP32, and SNES repositories, releases, tags, and contributors.",
+  alternates: { canonical: "/versions" },
+};
 
 const repositories = [
   {

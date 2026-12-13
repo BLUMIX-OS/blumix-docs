@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import {
   getFallbackContributorName,
   getGitHubUser,
@@ -6,6 +7,13 @@ import {
 } from "@/lib/github";
 
 export const revalidate = 3600;
+
+export const metadata: Metadata = {
+  title: "BLUMIX Contributors",
+  description:
+    "Meet the people building the BLUMIX operating system ecosystem for the Super Nintendo and ESP32.",
+  alternates: { canonical: "/contributors" },
+};
 
 const repositories = [
   { name: "blumix", label: "BLUMIX" },

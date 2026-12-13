@@ -43,9 +43,7 @@ export const metadata: Metadata = {
   creator: "BLUMIX-OS",
   publisher: "BLUMIX-OS",
   category: "Technology",
-  alternates: {
-    canonical: "https://blumix.dpdns.org",
-  },
+  alternates: { canonical: "/" },
   robots: {
     index: true,
     follow: true,
@@ -70,8 +68,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "https://avatars.githubusercontent.com/u/367861675?s=200&v=4",
-        width: 400,
-        height: 400,
+        width: 800,
+        height: 800,
         alt: "BlumixOS logo - Red mascot sitting on an SNES console",
       },
     ],
@@ -99,8 +97,8 @@ export default function RootLayout({
     description:
       "BLUMIX is a MINIX-based operating system designed to turn the SNES into a dumb terminal, using an ESP32 as a communication bridge to the server.",
     url: "https://blumix.dpdns.org",
-    image: "https://githubusercontent.com",
-    codeRepository: "https://github.com",
+    image: "https://avatars.githubusercontent.com/u/367861675?s=800&v=4",
+    codeRepository: "https://github.com/BLUMIX-OS/blumix",
     author: [
       {
         "@type": "Person",
@@ -130,9 +128,9 @@ export default function RootLayout({
       </head>
       <body>
         <Navbar />
-        <main className="mx-auto w-full max-w-7xl px-3 sm:px-6">
+        <div className="mx-auto w-full max-w-7xl px-3 sm:px-6">
           {children}
-        </main>
+        </div>
       </body>
     </html>
   );
