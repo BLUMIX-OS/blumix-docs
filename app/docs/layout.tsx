@@ -33,6 +33,7 @@ export default async function DocsLayout({
                 <SidebarTrigger
                   aria-label="Open or close the sidebar"
                   title="Open or close the sidebar"
+                  className="size-7 text-muted-foreground hover:bg-transparent hover:text-foreground md:hidden"
                 />
                 <span className="text-sm text-muted-foreground">
                   Documents
